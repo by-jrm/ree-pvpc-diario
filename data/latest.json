@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-23",
-  "fecha_comparacion": "2026-12-22",
+  "fecha": "2026-12-24",
+  "fecha_comparacion": "2026-12-23",
   "zona": "Península",
   "zona_horaria": "Europe/Madrid",
   "tarifa": "PVPC 2.0TD",
@@ -9,161 +9,161 @@
   "fuente": "REE/eSIOS API oficial",
   "url_fuente": "https://www.esios.ree.es/es/pvpc",
   "verificacion": "official_verified",
-  "validado_en": "2026-12-23T00:55:52+01:00",
+  "validado_en": "2026-12-24T00:49:02+01:00",
   "numero_intervalos": 24,
   "unidad": "€/kWh, término de energía sin impuestos",
-  "precio_medio_eur_kwh": 0.21458,
-  "precio_medio_dia_anterior_eur_kwh": 0.20207,
-  "variacion_porcentual_vs_anterior": 6.19,
-  "precio_medio_7_dias_eur_kwh": 0.1932,
-  "variacion_porcentual_vs_7_dias": 11.06,
+  "precio_medio_eur_kwh": 0.22048,
+  "precio_medio_dia_anterior_eur_kwh": 0.21458,
+  "variacion_porcentual_vs_anterior": 2.75,
+  "precio_medio_7_dias_eur_kwh": 0.18928,
+  "variacion_porcentual_vs_7_dias": 16.48,
   "minimo": {
-    "desde": "03:00",
-    "hasta": "04:00",
-    "precio_eur_kwh": 0.1348
+    "desde": "14:00",
+    "hasta": "15:00",
+    "precio_eur_kwh": 0.14102
   },
   "maximo": {
-    "desde": "20:00",
-    "hasta": "21:00",
-    "precio_eur_kwh": 0.31825
+    "desde": "18:00",
+    "hasta": "19:00",
+    "precio_eur_kwh": 0.37994
   },
   "mejores_tramos_2h_sin_solapamiento": [
     {
-      "desde": "03:00",
-      "hasta": "05:00",
-      "precio_medio_eur_kwh": 0.13685
+      "desde": "14:00",
+      "hasta": "16:00",
+      "precio_medio_eur_kwh": 0.14641
+    },
+    {
+      "desde": "06:00",
+      "hasta": "08:00",
+      "precio_medio_eur_kwh": 0.1623
     },
     {
       "desde": "01:00",
       "hasta": "03:00",
-      "precio_medio_eur_kwh": 0.16255
-    },
-    {
-      "desde": "14:00",
-      "hasta": "16:00",
-      "precio_medio_eur_kwh": 0.16393
+      "precio_medio_eur_kwh": 0.16662
     }
   ],
   "precios_horarios": [
     {
       "desde": "00:00",
       "hasta": "01:00",
-      "precio_eur_kwh": 0.17599
+      "precio_eur_kwh": 0.18079
     },
     {
       "desde": "01:00",
       "hasta": "02:00",
-      "precio_eur_kwh": 0.16932
+      "precio_eur_kwh": 0.16272
     },
     {
       "desde": "02:00",
       "hasta": "03:00",
-      "precio_eur_kwh": 0.15578
+      "precio_eur_kwh": 0.17051
     },
     {
       "desde": "03:00",
       "hasta": "04:00",
-      "precio_eur_kwh": 0.1348
+      "precio_eur_kwh": 0.17122
     },
     {
       "desde": "04:00",
       "hasta": "05:00",
-      "precio_eur_kwh": 0.1389
+      "precio_eur_kwh": 0.17164
     },
     {
       "desde": "05:00",
       "hasta": "06:00",
-      "precio_eur_kwh": 0.15331
+      "precio_eur_kwh": 0.17266
     },
     {
       "desde": "06:00",
       "hasta": "07:00",
-      "precio_eur_kwh": 0.17491
+      "precio_eur_kwh": 0.1648
     },
     {
       "desde": "07:00",
       "hasta": "08:00",
-      "precio_eur_kwh": 0.19454
+      "precio_eur_kwh": 0.15979
     },
     {
       "desde": "08:00",
       "hasta": "09:00",
-      "precio_eur_kwh": 0.24421
+      "precio_eur_kwh": 0.21583
     },
     {
       "desde": "09:00",
       "hasta": "10:00",
-      "precio_eur_kwh": 0.21422
+      "precio_eur_kwh": 0.20546
     },
     {
       "desde": "10:00",
       "hasta": "11:00",
-      "precio_eur_kwh": 0.26055
+      "precio_eur_kwh": 0.22824
     },
     {
       "desde": "11:00",
       "hasta": "12:00",
-      "precio_eur_kwh": 0.22647
+      "precio_eur_kwh": 0.20815
     },
     {
       "desde": "12:00",
       "hasta": "13:00",
-      "precio_eur_kwh": 0.22156
+      "precio_eur_kwh": 0.20688
     },
     {
       "desde": "13:00",
       "hasta": "14:00",
-      "precio_eur_kwh": 0.22316
+      "precio_eur_kwh": 0.2076
     },
     {
       "desde": "14:00",
       "hasta": "15:00",
-      "precio_eur_kwh": 0.15487
+      "precio_eur_kwh": 0.14102
     },
     {
       "desde": "15:00",
       "hasta": "16:00",
-      "precio_eur_kwh": 0.17299
+      "precio_eur_kwh": 0.1518
     },
     {
       "desde": "16:00",
       "hasta": "17:00",
-      "precio_eur_kwh": 0.21096
+      "precio_eur_kwh": 0.19248
     },
     {
       "desde": "17:00",
       "hasta": "18:00",
-      "precio_eur_kwh": 0.22395
+      "precio_eur_kwh": 0.26193
     },
     {
       "desde": "18:00",
       "hasta": "19:00",
-      "precio_eur_kwh": 0.30554
+      "precio_eur_kwh": 0.37994
     },
     {
       "desde": "19:00",
       "hasta": "20:00",
-      "precio_eur_kwh": 0.311
+      "precio_eur_kwh": 0.37029
     },
     {
       "desde": "20:00",
       "hasta": "21:00",
-      "precio_eur_kwh": 0.31825
+      "precio_eur_kwh": 0.35186
     },
     {
       "desde": "21:00",
       "hasta": "22:00",
-      "precio_eur_kwh": 0.31402
+      "precio_eur_kwh": 0.33403
     },
     {
       "desde": "22:00",
       "hasta": "23:00",
-      "precio_eur_kwh": 0.23498
+      "precio_eur_kwh": 0.24695
     },
     {
       "desde": "23:00",
       "hasta": "00:00",
-      "precio_eur_kwh": 0.21558
+      "precio_eur_kwh": 0.23485
     }
   ]
 }
